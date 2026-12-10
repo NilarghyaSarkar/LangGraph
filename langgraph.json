@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./swarm_studio.py:app"
+  },
+  "env": ".env"
+}
