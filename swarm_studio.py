@@ -76,3 +76,12 @@ swarm_agent = create_swarm(
 )
 
 app=swarm_agent.compile()
+
+config={"configurable":{"thread_id":"my_123"}}
+
+result=app.invoke({"role":"user","content":(
+            "I was charged twice for order ORD-5521 last week. "
+            "I need a refund for the duplicate charge."
+        )},config)
+
+print(result['messages'][-1].content)
